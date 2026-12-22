@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Parikh;Naman;;;
+FN:Naman Parikh
+EMAIL;TYPE=INTERNET,HOME,PREF:naman10parikh@gmail.com
+item1.URL:https://www.linkedin.com/in/naman-parikh1
+item1.X-ABLabel:LinkedIn
+ADR;TYPE=HOME:;;;Seattle;WA;;USA
+NOTE:We met at Microsoft. We stayed in touch on purpose.
+END:VCARD

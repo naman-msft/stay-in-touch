@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action mailto:">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Let's stay in touch | Naman Parikh</title>
+  <meta name="description" content="Naman's work alias retires on Dec 31. Leave your personal email and stay one message apart.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15120f" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Before my work alias goes dark">
+  <meta property="og:description" content="One small favor before Dec 31. Ten seconds, two fields, and you're on the short list.">
+  <meta property="og:url" content="https://naman-msft.github.io/stay-in-touch/">
+  <meta property="og:image" content="https://naman-msft.github.io/stay-in-touch/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="page-stay">
+  <a class="skip" href="#join">Skip to the form</a>
+
+  <main class="wrap">
+    <div class="intro">
+      <header class="hero rise">
+        <p class="eyebrow">Signing off from Microsoft on Dec 31</p>
+        <h1>My alias is retiring. <em>I'm not.</em></h1>
+        <p class="lead">Leave your personal email and we stay one message apart. It goes to one inbox: mine. Nobody else sees the list. Not even you.</p>
+      </header>
+
+      <section class="card rise rise-2" aria-labelledby="me-name">
+        <div class="card-head">
+          <div class="avatar" aria-hidden="true">NP</div>
+          <div>
+            <h2 id="me-name">Naman Parikh</h2>
+            <p class="tagline">PM on Azure HPC until Dec 31. Next chapter: loading.</p>
+          </div>
+        </div>
+        <p class="hook">Leave a personal email so we don't lose touch after Dec 31. I'll write when I land somewhere new.</p>
+        <dl class="facts">
+          <div><dt>Email</dt><dd><a href="mailto:naman10parikh@gmail.com">naman10parikh@gmail.com</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/naman-parikh1" rel="noopener">linkedin.com/in/naman-parikh1</a></dd></div>
+          <div><dt>Based in</dt><dd>Seattle, WA</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="btn btn-ghost" href="naman.vcf" download="Naman-Parikh.vcf">Save my contact</a>
+          <a class="btn btn-ghost" data-link="map" hidden>Explore the map</a>
+          <a class="btn btn-ghost" data-link="news" hidden>Read the farewell newsletter</a>
+        </div>
+      </section>
+    </div>
+
+    <div class="side">
+      <section id="thanks" class="panel thanks" tabindex="-1" aria-labelledby="thanks-title">
+        <div class="check" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        </div>
+        <h2 id="thanks-title">Done. You're officially hard to lose.</h2>
+        <p id="thanks-sent">Your details went to my personal inbox and nowhere else. Here's my card, so we're even.</p>
+        <p id="thanks-mailto" hidden>Your email app should be open with your details. Hit Send and they go to my personal inbox and nowhere else. Here's my card, so we're even.</p>
+        <div class="actions">
+          <a class="btn" href="naman.vcf" download="Naman-Parikh.vcf">Save my contact card</a>
+          <a class="btn btn-ghost" href="mailto:naman10parikh@gmail.com?subject=Hi%20from%20the%20other%20side">Email me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/naman-parikh1" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" data-link="map" hidden>Explore the map</a>
+          <a class="btn btn-ghost" data-link="news" hidden>Read the farewell newsletter</a>
+        </div>
+        <p id="thanks-again" class="small" hidden>Email app didn't open? <a href="mailto:naman10parikh@gmail.com" id="mailto-again">Open it again</a>.</p>
+        <p class="small">Made a typo? Send it again. The newest one wins.</p>
+      </section>
+
+      <section id="join" class="panel rise rise-3" aria-labelledby="join-title">
+        <h2 id="join-title">Your turn. Ten seconds, tops.</h2>
+        <p class="sub">Name and personal email are all I need. The rest is a bonus round.</p>
+
+        <form id="contact-form" action="mailto:naman10parikh@gmail.com?subject=Staying%20in%20touch" method="post" enctype="text/plain" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="name-error">
+            <p id="name-error" class="error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Personal email</label>
+            <p id="email-hint" class="hint">Not your work one. Those have a way of vanishing. Ask me how I know.</p>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" required aria-describedby="email-hint email-error">
+            <p id="email-work" class="warn" aria-live="polite" hidden>That looks like a work address. A personal one will outlive it.</p>
+            <p id="email-error" class="error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="howWeKnow">How we know each other <span class="optional">(optional)</span></label>
+            <input id="howWeKnow" name="howWeKnow" type="text" maxlength="200" list="how-options" placeholder="Same team, on-call trenches, that one offsite" aria-describedby="howWeKnow-error">
+            <datalist id="how-options">
+              <option value="Same team"></option>
+              <option value="Worked on a project together"></option>
+              <option value="On-call buddies"></option>
+              <option value="Hallway and coffee chats"></option>
+              <option value="Mentor or mentee"></option>
+              <option value="Met at an event"></option>
+            </datalist>
+            <p id="howWeKnow-error" class="error" aria-live="polite"></p>
+          </div>
+
+          <details class="more">
+            <summary><span>Add phone, LinkedIn or a note <span class="optional">(optional)</span></span></summary>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <p id="phone-hint" class="hint">For texts that are not about outages.</p>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" aria-describedby="phone-hint phone-error">
+              <p id="phone-error" class="error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="linkedin">LinkedIn</label>
+              <input id="linkedin" name="linkedin" type="text" inputmode="url" autocomplete="url" maxlength="200" placeholder="linkedin.com/in/you" aria-describedby="linkedin-error">
+              <p id="linkedin-error" class="error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="note">A note for me</label>
+              <textarea id="note" name="note" maxlength="1000" rows="4" placeholder="A memory, a book rec, a dare." aria-describedby="note-error"></textarea>
+              <p id="note-error" class="error" aria-live="polite"></p>
+            </div>
+          </details>
+
+          <div class="hp" aria-hidden="true">
+            <label for="website">Leave this empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="consent">
+            <input id="consent" name="consent" type="checkbox" value="true" aria-required="true" aria-describedby="consent-error">
+            <label for="consent">Only Naman sees this. He'll use it just to stay in touch. Ask him anytime to delete it.</label>
+          </div>
+          <p id="consent-error" class="error" aria-live="polite"></p>
+
+          <button class="btn btn-block" type="submit">Count me in</button>
+          <p id="form-status" class="status" role="status" aria-live="polite"></p>
+          <a class="btn btn-ghost btn-block" href="mailto:naman10parikh@gmail.com" id="mailto-fallback" hidden>Email my details instead</a>
+        </form>
+      </section>
+    </div>
+
+    <footer class="foot">
+      <p>Private by design. No public list, no tracking, no mailing list. Want your details deleted? Email me and they're gone.</p>
+    </footer>
+  </main>
+</body>
+</html>
