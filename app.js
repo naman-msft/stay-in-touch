@@ -12,6 +12,9 @@
   }
 
   const NAMAN_EMAIL = 'naman10parikh@gmail.com';
+  // Until Naman's last day the pre-filled email also copies his work inbox, which closes on Jan 1, 2027.
+  const WORK_CC = 'namanparikh@microsoft.com';
+  const WORK_CC_UNTIL = Date.parse('2027-01-01T00:00:00-08:00');
   // The only place a static copy of this page ever posts to: a Google Apps Script web app.
   const APPS_SCRIPT_RE =
     /^https:\/\/script\.google\.com\/(?:macros|a\/macros\/[A-Za-z0-9.-]+)\/s\/[A-Za-z0-9_-]+\/exec$/;
@@ -212,7 +215,8 @@
     const build = (note) => {
       const lines = note ? [...head, '', 'Note:', ...note.split('\n')] : head;
       const body = encodeURIComponent([...lines, '', 'Sent from the stay-in-touch page.'].join('\r\n'));
-      return `mailto:${NAMAN_EMAIL}?subject=${subject}&body=${body}`;
+      const cc = Date.now() < WORK_CC_UNTIL ? `cc=${WORK_CC}&` : '';
+      return `mailto:${NAMAN_EMAIL}?${cc}subject=${subject}&body=${body}`;
     };
     let href = build(v.note);
     let note = Array.from(v.note);
